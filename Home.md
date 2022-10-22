@@ -60,6 +60,7 @@ to upgrade your cards.
 
 ### 2.2 Use Case Diagram
 
+https://github.com/i3ene/decksterous/blob/156010267407368b3110321a462de5011e5733de/Unbenanntes%20Diagramm.drawio
 //TODO ?
 
 ### 2.3 Technology Stack
