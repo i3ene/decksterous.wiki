@@ -36,8 +36,19 @@ conditions of the development process.
 The game is going to be realized as a Webapplication.
 
 Planned Subsystems are:
+* Account System: \
+Users can create accounts so sessions can be connected to a person as well as to join requests. User data must be stored alongside the posting data.
+* Storing Data: \
+User data for accounts and possibly profiles has to be stored. The data storage will form the foundation for the visualization, account system, search and the gameplay feature.
+* Game Lobbys: \
+For players to find and join a game, there is a lobby system. Every possible game will be listed.
+* Authentication Page: \
+The authentication page is our initial landing page for new users. There is an option to signup and signin, as well as reset your forgotten password. It contains only minimal information to not confuse any user. Any navigation to unauthorized sites will lead to redirection of this page.
+* Navigation Page: \
+This is a collection of more subsystem/-pages for users to easily navigate to. It contains a sorted and grouped navigation menu on the left hand site of the screen.
+* Profile Page: \
+Every information about a user itself is displayed here. This contains level, ranking, inventory/items, etc.
 
-//TODO
 
 ### 1.3 References
 
