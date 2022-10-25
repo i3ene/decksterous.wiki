@@ -77,19 +77,29 @@ to upgrade your cards.
 The technology we use is:
 
 Backend:
--Node.js which will be powered by Express.js for web capability and Socket.io for WebSocket handling
+- Node.js which will be powered by:
+- Express.js for web capability
+- Socket.io for WebSocket handling
+- Seqeuelize as ORM (Object Relation Model) adapter for database connection
+- JWT (JSON Web Token) for authentication
+- MariaDB for storing data
 
 Frontend:
--TypeScript with the Angular and Material frameworks.
+- TypeScript with:
+- Angular framework
+- Material Design framework
+- Socket.IO Client for WebSocket
 
 IDE:
--IntelliJ and Visual Studio Code
+- IntelliJ and Visual Studio Code
 
 Project Management:
--YouTrack -GitHub -Discord
+- YouTrack
+- GitHub
+- Discord
 
 Deployment:
--not sure yet
+- not sure yet
 
 ## 3. Specific Requirements
 
