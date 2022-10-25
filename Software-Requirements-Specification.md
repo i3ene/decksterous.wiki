@@ -201,7 +201,16 @@ e.g Card packs).
 
 The User interfaces that will be implented are:
 
-//TODO
+- Login - this page is used to log in
+- Register - form to signup
+- Forgot Password - form to reset a forgotten password
+- Dashboard - summary of many different things, such as: short user information, last games played, etc.
+- Profile - contains all player information such as level, ranking, inventory/items
+- Friend List - lists all friends of a player
+- Lobbies - lists all available game lobbies a player can join, as well as create a new lobby
+- Market - a marketplace for players to exchange items
+- Story - this page is for single player games
+- Settings - shows different settings (page display, etc.)
 
 ### 3.9 Applicable Standards
 
