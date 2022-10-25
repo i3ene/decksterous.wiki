@@ -1,5 +1,3 @@
-# Software Requirements Specification
-
 ## Table of contents
 
 - [Table of contents](#table-of-contents)
@@ -28,26 +26,26 @@
 ### 1.1 Purpose
 
 This Software Requirements Specification (SRS) describes all specifications for the application "Decksterous". It
-includes an overview about this project and its vision, detailed information about the planned features and boundary
+includes an overview of this project and its vision, detailed information about the planned features and boundary
 conditions of the development process.
 
 ### 1.2 Scope
 
-The game is going to be realized as a Webapplication.
+The game is going to be realized as a Web application.
 
 Planned Subsystems are:
 * Account System: \
-Users can create accounts so sessions can be connected to a person as well as to join requests. User data must be stored alongside the posting data.
+Users can create accounts so sessions can be connected to a person as well as join requests. User data must be stored alongside the posting data.
 * Storing Data: \
-User data for accounts and possibly profiles has to be stored. The data storage will form the foundation for the visualization, account system, search and the gameplay feature.
+User data for accounts and possibly profiles have to be stored. The data storage will form the foundation for the visualization, account system, search and gameplay feature.
 * Game Lobbys: \
 For players to find and join a game, there is a lobby system. Every possible game will be listed.
 * Authentication Page: \
-The authentication page is our initial landing page for new users. There is an option to signup and signin, as well as reset your forgotten password. It contains only minimal information to not confuse any user. Any navigation to unauthorized sites will lead to redirection of this page.
+The authentication page is our initial landing page for new users. There is an option to signup and sign in, as well as reset your forgotten password. It contains only minimal information to not confuse any user. Any navigation to unauthorized sites will lead to the redirection of this page.
 * Navigation Page: \
-This is a collection of more subsystem/-pages for users to easily navigate to. It contains a sorted and grouped navigation menu on the left hand site of the screen.
+This is a collection of more subsystem/-pages for users to easily navigate to. It contains a sorted and grouped navigation menu on the left-hand side of the screen.
 * Profile Page: \
-Every information about a user itself is displayed here. This contains level, ranking, inventory/items, etc.
+All information about a user itself is displayed here. This contains level, ranking, inventory/items, etc.
 
 
 ### 1.3 References
@@ -59,7 +57,7 @@ Every information about a user itself is displayed here. This contains level, ra
 
 ## 2. Overall Description
 
-The following chapter provides an overview of this project with vision and Overall Use Case Diagram.
+The following chapter provides an overview of this project with a vision and Overall Use Case Diagram.
 
 ### 2.1 Vision
 
@@ -121,7 +119,7 @@ Until December we plan to implement:
 
 #### 3.1.1 Login & Account
 
-Our first milestone is that everyone can login or if they have no account yet, can register. After that we need to make
+Our first milestone is that everyone can log in or if they have no account yet, can register. After that, we need to make
 sure every player has all unlocked cards available to select.
 
 #### 3.1.2 Picking cards for your deck
@@ -131,11 +129,11 @@ Since the player has their cards available, they should be able to create differ
 #### 3.1.3 Challenging other players
 
 Once the deck is created, there will be an option to challenge other players. It will be a round based 1v1 game, where
-each player is able to choose his actions (e.g. play card, attack with already played card, ...)
+each player can choose his actions (e.g. play a card, attack with an already played card, ...)
 
 #### 3.1.4 Competing in tournaments
 
-There is a tournament function planned, where players can get rewards for competing and especially placing good.
+There is a tournament function planned, where players can get rewards for competing and especially placing well.
 
 #### 3.1.5 Levelling up
 
@@ -152,7 +150,7 @@ comfortable as possible using the game. Another big point is the fun factor, whi
 
 #### 3.2.1 Familiar Feeling
 
-We want to implement a webapp with familiar designs and functions. This way users are able to interact in familiar ways
+We want to implement a web app with familiar designs and functions. This way users can interact in familiar ways
 with the application without having to learn new interfaces. The plan is to make everything as easy as possible for the
 players.
 
@@ -177,28 +175,28 @@ necessary as well.
 
 #### 3.4.3 App perfomance / Response time
 
-To provide the best perfomance we aim to keep the response time as low as possible, which will make the user experience
-much better. This is given because we only put out requests if we really need a component, so nothing gets loaded
+To provide the best performance we aim to keep the response time as low as possible, which will make the user experience
+much better. This is given because we only put out requests if we need a component, so nothing gets loaded
 unnecessarily.
 
 ### 3.5 Supportability
 
 #### 3.5.1 Coding Standards
 
-We are going to write the code by using all of the most common clean code standards. For example we will name our
-variables and methods by their functionalities. This will keep the code easy to read by everyone and make further
-developement much easier. Our code formatting is going to be handled by 'Prettier', which is a code formatter that
+We are going to write the code by using all of the most common clean code standards. For example, we will name our
+variables and methods by their functionalities. This will keep the code easy to read for everyone and make further
+development much easier. Our code formatting is going to be handled by 'Prettier', which is a tool that
 allows all developers to have the same formatting.
 
 #### 3.5.2 Testing Strategy
 
-The application will have a high test coverage and all important functionalities and edge cases should be tested.
+The application will have high test coverage and all important functionalities and edge cases should be tested.
 Further mistakes in the implementation will be discovered instantly and it will be easy to locate the error.
 
 ### 3.6 Design Constraints
 
-We are trying to provide a modern and easy to handle design for the UI as well as for the architecture of our
-application. To achieve that the functionalities will be kept as modular as possible.
+We are trying to provide a modern and easy-to-handle design for the UI as well as for the architecture of our
+application. All functionalities will be kept as modular as possible, to achieve that goal.
 
 ### 3.7 Purchasable Components
 
@@ -209,23 +207,22 @@ e.g Card packs).
 
 #### 3.8.1 User Interfaces
 
-The User interfaces that will be implented are:
+The User interfaces which are going to be implemented are:
 
-- Login - this page is used to log in
+- Login - page to log in
 - Register - form to signup
-- Forgot Password - form to reset a forgotten password
-- Dashboard - summary of many different things, such as: short user information, last games played, etc.
+- Forgot password - form to reset a forgotten password
+- Dashboard - summary of many different things, such as short user information, last games played etc.
 - Profile - contains all player information such as level, ranking, inventory/items
 - Friend List - lists all friends of a player
 - Lobbies - lists all available game lobbies a player can join, as well as create a new lobby
 - Market - a marketplace for players to exchange items
-- Story - this page is for single player games
-- Settings - shows different settings (page display, etc.)
+- Story - this page is for single-player games
+- Settings - shows different settings (page display etc.)
 
 ### 3.9 Applicable Standards
 
-The development will follow the common clean code standards and naming conventions. Also we will create a definition of
-d which will be added here as soon as its complete.
+The development will follow the common clean code standards and naming conventions.
 
 ## 4. Supporting Information
 
