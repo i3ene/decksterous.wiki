@@ -59,12 +59,7 @@ even possible to lose cards permanently, so choose wisely with what cards you wa
 to upgrade your cards.
 
 ### 2.2 Use Case Diagram
-<HTML>
-<div class="mxgraph" style="max-width:100%;border:1px solid transparent;" data-mxgraph="{&quot;highlight&quot;:&quot;#4C0099&quot;,&quot;nav&quot;:true,&quot;resize&quot;:true,&quot;toolbar&quot;:&quot;zoom layers tags lightbox&quot;,&quot;edit&quot;:&quot;_blank&quot;,&quot;xml&quot;:&quot;&lt;mxfile host=\&quot;app.diagrams.net\&quot; modified=\&quot;2022-10-22T15:18:03.725Z\&quot; agent=\&quot;5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Safari/537.36\&quot; etag=\&quot;yEe7tTjbOxzEH8M9DENV\&quot; version=\&quot;20.5.0\&quot; type=\&quot;github\&quot;&gt;&lt;diagram id=\&quot;XJNOSI2BftMgy4ogSQp6\&quot; name=\&quot;Seite-1\&quot;&gt;5ZrLcpswFIafxst2jMC3ZWznMmmaupPONOlOgWNbE4EcIXzJ01cKwoCEY6dxTOJuPOhISOLX/wmOxg13EC7POZ5Nv7MAaAM1g2XDHTYQ6nhN+asCqyzgpYEJJ0EacvLADXkCHdT3TRISQFxqKBijgszKQZ9FEfiiFMOcs0W52ZjR8qgzPAErcONjakd/k0BM02gXdfL4BZDJNBvZaffSmhBnjfWTxFMcsEUh5J423AFnTKRX4XIAVGmX6ZLed7ahdj0xDpHY5QYE94tk/u3PL37zY9hvd+6e8OiL7mWOaaIfeEbxCrieslhlOsjZz9RlEtITXzDecPtz4IJIpa7wPdARi4kgLJJN7pkQLCw0OKFkoioEm8noVIRUFhx5OWaROMMhococF0DnoNrrCu0FB+nygFE17DCAMU6ofOQ+1v36UgFQM4oFZw9gNxwTSu2oLWCmhpw3LAshLeg5sBAEX8kmWW1mU+1up63Li9wrrg5NCzbJmmHtzsm653wB5YVew1esp2utJ4cJiZU8z6PJ561eX9m3REoW+ospEXAzw76qWUioy2u2B9VQt6yaa4vmNCtU67yXap6lmq1PFJyo7UTZjeI4Jv6z3zAXdrigFmdJFIAauylLUjK+ui0W7lThaysrDpfFyuFKlzZqLsefgNjuBwhKu5y9MgXpWxXKZzEOFAsyL++NVcuhRxgxImec44JaZVxaxorGLOE+6LuKe5nRkecZDjKBSoWxOpJrhVeFZjPVIN59wu2W4bW0w9x5a0l3MmP34vpxdJU0Hy8v6W3r+tfw9GdcsSX7HLAA9RIF/+Gt5FqYVhhrI7ntshwuqiAXVfinuwdyK8VChyJ3ScRtzqos3RVqcmxVoUytgV4lxqntt3miLmq9Zhk21PtHak2akIn/q6kteWcP7NmvT/W6VJ+hOIRayXONHW+9ddaGXuvA6DlF8NYYVqP3thfta5F96cu6+IbebLlPj7bXMjrydkN7X+C2LTMq1WVaiHkQ1wsuMj5VnLrB7RwI3N1h2gpJu05IHNPb7ieFpGctvJ/EMlVXiTZqskWktEoo1AuMZ2SHqCKnPiwwGbEfPD/cC2m9D0WasyfSnAOT5thJnGNZRiIiym4on19FLALj8EqHrIMv86QtJEFAN+FatUu/iVjHNdSuILZd4RpzH90fsHZaGB2v/OZxWv3y22nUMbvfPAOu+MA7rPz2ceYRy4+MzcerW307Lz5i9Z2O8cZu1i2/nQke8dbvudu/lQ8rv51cHrP7jUO5+jcfO8U7YvevtX3haOWg8mdZ6f/hfjNPr9v8yE66jtj8pvq9d1NfFvN/qaQZcv5XH/f0Lw==&lt;/diagram&gt;&lt;/mxfile&gt;&quot;}"></div>
-<script type="text/javascript" src="https://viewer.diagrams.net/js/viewer-static.min.js"></script>
-</HTML>
-
-//TODO ?
+![Diagram](https://i3ene.github.io/decksterous/use_case_diagram.drawio.svg)
 
 ### 2.3 Technology Stack
 
