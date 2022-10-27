@@ -97,7 +97,7 @@ Project Management:
 - Discord
 
 Deployment:
-- not sure yet
+- tbd
 
 ## 3. Specific Requirements
 
@@ -188,10 +188,6 @@ variables and methods by their functionalities. This will keep the code easy to 
 development much easier. Our code formatting is going to be handled by 'Prettier', which is a tool that
 allows all developers to have the same formatting.
 
-#### 3.5.2 Testing Strategy
-
-The application will have high test coverage and all important functionalities and edge cases should be tested.
-Further mistakes in the implementation will be discovered instantly and it will be easy to locate the error.
 
 ### 3.6 Design Constraints
 
@@ -200,7 +196,7 @@ application. All functionalities will be kept as modular as possible, to achieve
 
 ### 3.7 Purchasable Components
 
-We don't have any purchased components yet. If there will be purchased components in the future we will list them here (
+We don't have any purchased components yet (tbd). If there will be purchased components in the future we will list them here (
 e.g Card packs).
 
 ### 3.8 Interfaces
