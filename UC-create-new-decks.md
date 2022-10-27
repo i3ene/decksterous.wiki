@@ -20,6 +20,7 @@ Every user can create new decks with the already-owned cards. It is possible to 
 
 ### 2.1.1 Activity Diagram
 
+![Diagram](https://i3ene.github.io/decksterous/diagrams/activity_create_decks.drawio.svg)
 
 ### 2.1.2 Mock-up
 
