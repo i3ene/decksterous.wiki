@@ -68,7 +68,7 @@ even possible to lose cards permanently, so choose wisely with what cards you wa
 to upgrade your cards.
 
 ### 2.2 Use Case Diagram
-![Diagram](https://i3ene.github.io/decksterous/use_case_diagram.drawio.svg)
+![Diagram](https://i3ene.github.io/decksterous/diagrams/use_case_diagram.drawio.svg)
 
 ### 2.3 Technology Stack
 
