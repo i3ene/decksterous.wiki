@@ -15,11 +15,11 @@ sequenceDiagram
     participant Client
     participant API
     participant Database
-    Client->>API: Login Request
-    API->>Database: Get User
-    Database-->>API: User Result
+    Client->>+API: Login Request
+    API->>+Database: Get User
+    Database-->>-API: User Result
     API->>API: Check Password
-    API-->>Client: Send JWT
+    API-->>-Client: Send JWT
     Client->>Client: Store Token
 ```
 
@@ -29,9 +29,9 @@ Any backend process with autentication needed:
 sequenceDiagram
     participant Client
     participant API
-    Client->>API: Any Request
+    Client->>+API: Any Request
     API->>API: Verify Token
     API->>API: Retrieve User Information
     API->>API: Process Request
-    API-->>Client: Any Response
+    API-->>-Client: Any Response
 ```
