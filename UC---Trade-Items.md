@@ -37,19 +37,19 @@ Feature: trade items
   Background:
     And I am on the homepage
 
-  Scenario: select friend for trading
+  Scenario: select a friend for trading
     Given I am signed in with username "USER" and password "PASSWORD"
     And I am on the "main" page
     When I press the "inventory" button
     Then I am on the "inventory" page
-    Where I press on the "trade items" button
+    When I press the "trade items" button
     Then I am on the "trade items" page
     When I select a friend listed on this page
     Then they will receive a 'trade'-request
   
-Scenario: friend refuses request
+Scenario: friend refuses the request
     Given the friend is refusing the request
-    Then I will receive a popup
+    Then I will receive a pop-up
     Where I get informed that the request was declined
 
 
@@ -62,11 +62,11 @@ Scenario: friend accepts request
 
 Scenario: either player aborts the trade action
     Given either player clicks on the 'cancel trade' button
-    Then both users receive a popup which says 'Trade cancelled'
+    Then both users receive a pop-up which says 'Trade cancelled'
 
 Scenario: both players click on the 'accept trade' button
 Given both players click on the 'accept trade' button
-Then I will receive a popup which says 'Trade successfully'
+Then I will receive a pop-up which says 'Trade successfully'
 And I can find my new items in the inventory
 ```
 
