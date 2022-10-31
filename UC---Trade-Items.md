@@ -23,6 +23,7 @@ Every user has the option to trade items from their friend list. A connection be
 
 ### 2.1.1 Activity Diagram
 
+![Diagram](https://i3ene.github.io/decksterous/diagrams/activity_trade_items.drawio.svg)
 
 ### 2.1.2 Mock-up
 
