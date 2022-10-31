@@ -2,18 +2,18 @@
 Trading operation
 
 ## 1.1 Brief Description
-Every user has the option to trade items from their inventory. A connection between two players is required for this action.
+Every user has the option to trade items from their friend list. A connection between two players is required for this action.
 
-- inventory, cards and friends needed
+- cards and friends needed
 - description: trade items
-- location: inside the inventory, there will be a 'trade' button
+- location: inside the friend list, there will be a 'trade' button
 - time: whenever two users are willing to trade some of their items 
 
 
 # 2 Flow of Events
 ## 2.1 Basic Flow
-- User clicks on the 'inventory' button
-- User clicks on the 'trade items' button
+- User clicks on the 'friend list' button
+- User clicks on the 'trade items' button next to a friend
 - User sees their friends and can select one of them
 - The friend receives a 'trade'-request they can accept or decline
 - Friend accepts the request
@@ -40,8 +40,8 @@ Feature: trade items
   Scenario: select a friend for trading
     Given I am signed in with username "USER" and password "PASSWORD"
     And I am on the "main" page
-    When I press the "inventory" button
-    Then I am on the "inventory" page
+    When I press the "friend list" button
+    Then I am on the "friend list" page
     When I press the "trade items" button
     Then I am on the "trade items" page
     When I select a friend listed on this page
@@ -65,9 +65,9 @@ Scenario: either player aborts the trade action
     Then both users receive a pop-up which says 'Trade cancelled'
 
 Scenario: both players click on the 'accept trade' button
-Given both players click on the 'accept trade' button
-Then I will receive a pop-up which says 'Trade successfully'
-And I can find my new items in the inventory
+    Given both players click on the 'accept trade' button
+    Then I will receive a pop-up which says 'Trade successfully'
+    And I can find my new items in the inventory
 ```
 
 ## 2.2 Alternative Flows
