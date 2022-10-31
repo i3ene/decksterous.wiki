@@ -27,6 +27,7 @@ Every user has the option to trade items from their friend list. A connection be
 
 ### 2.1.2 Mock-up
 
+![Mockup](https://i3ene.github.io/decksterous/diagrams/mockup_trade_items.svg)
 
 ### 2.1.3 Narrative
 ```gherkin
