@@ -24,6 +24,10 @@ Every user can create new decks with the already-owned cards. It is possible to 
 
 ### 2.1.2 Mock-up
 
+![Mockup](https://i3ene.github.io/decksterous/diagrams/mockup_inventory.svg)
+
+![Mockup](https://i3ene.github.io/decksterous/diagrams/mockup_create_deck.svg)
+
 
 ### 2.1.3 Narrative
 ```gherkin
