@@ -1,70 +1,73 @@
-# 1 Create Decks
-Create operation
+# 1 Trade items
+Trading operation
 
 ## 1.1 Brief Description
-Every normal user can create new operations, making him the organizer of the newly created operation. An organizer must provide a good deal of information about the upcoming operation, like
+Every user has the option to trade items from their inventory. A connection between two players is required for this action.
 
-- required ressources (must have, optional)
-- the public and the private description of the operation
-- the place/location
-- the date and time the operation takes place 
+- inventory, cards and friends needed
+- description: trade items
+- location: inside the inventory, there will be a 'trade' button
+- time: whenever two users are willing to trade some of their items 
 
-The information can be split into a public and a private part. The private part can only be seen by accepted team members.
 
 # 2 Flow of Events
 ## 2.1 Basic Flow
-- User clicks on "create operation" button
-- User fills in the the form
-- User clicks on "create" to create the operation, he will be sent to the details view of the operation. A success message will be shown.
-- User clicks on "cancel" to close the form without saving the operation.
+- User clicks on the 'inventory' button
+- User clicks on the 'trade items' button
+- User sees their friends and can select one of them
+- The friend receives a 'trade'-request they can accept or decline
+- Friend accepts the request
+- Users can select items out of their inventory and see the selections displayed in real-time.
+- Both users click on the 'accept trade' button
+- User has acquired items now in their inventory
 
 ### 2.1.1 Activity Diagram
-![Organization Application Activity Diagram](../Diagrams/UCs/CreateOperationActivityDiagramm.jpg)
+
 
 ### 2.1.2 Mock-up
-![Create Operation Form Wireframe](../Pictures/Wireframes/CreateOperation.png)
+
 
 ### 2.1.3 Narrative
 ```gherkin
-Feature: new operation
+Feature: trade items
 
-  As a signed in user
-  i want to create a new operation
-  and provide additional information regarding my intentions
-  in order to find willing helpers.
+  As a signed-in user
+  I want to trade items with my friends
 
   Background:
     And I am on the homepage
 
-  Scenario: open new operation dialog
+  Scenario: select friend for trading
     Given I am signed in with username "USER" and password "PASSWORD"
     And I am on the "main" page
-    When I press the "new operation" button
-    Then I am on the "new operation" page
+    When I press the "inventory" button
+    Then I am on the "inventory" page
+    Where I press on the "trade items" button
+    Then I am on the "trade items" page
+    When I select a friend listed on this page
+    Then they will receive a 'trade'-request
+  
+Scenario: friend refuses request
+    Given the friend is refusing the request
+    Then I will receive a popup
+    Where I get informed that the request was declined
 
-  Scenario: enter valid data and save the operation
-    Given I am signed in with username "USER" and password "PASSWORD"
-    And I am on the "new operation" page
-    When I enter "operation XY" in the field "title"
-    And I enter "Karlsruhe" in the field "location"
-    And I enter "01.01.2018" in the field "date"
-    And I enter "public description" in the field "public_descripion"
-    And I enter "private description" in the field "private_description"
-    And I press the "save" button
-    Then I am on the "details" page
-    And I receive a "success" message
 
-  Scenario: enter invalid data and save the operation
-    Given I am signed in with username "USER" and password "PASSWORD"
-    And I am on the "new operation" page
-    When I enter "operation XY" in the field "title"
-    And I enter "Karlsruhe" in the field "location"
-    And I enter "no date" in the field "date"
-    And I enter "" in the field "public_descripion"
-    And I enter "" in the field "private_description"
-    And I press the "save" button
-    Then I am on the "new operation" page
-    And I receive a "error" message
+Scenario: friend accepts request
+    Given the friend is accepting the request
+    Both players will see the trade menu
+    Where I can select the cards I want to trade
+    And I see the cards my friend selects
+
+
+Scenario: either player aborts the trade action
+    Given either player clicks on the 'cancel trade' button
+    Then both users receive a popup which says 'Trade cancelled'
+
+Scenario: both players click on the 'accept trade' button
+Given both players click on the 'accept trade' button
+Then I will receive a popup which says 'Trade successfully'
+And I can find my new items in the inventory
 ```
 
 ## 2.2 Alternative Flows
