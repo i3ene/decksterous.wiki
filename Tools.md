@@ -1,2 +1,2 @@
 ## List
-- 3D Modelling: [Figura][https://figuro.io/Designer]
+- 3D Modelling: [Figuro](https://figuro.io/Designer)
