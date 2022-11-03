@@ -50,6 +50,8 @@ Feature: Create new decks
     Given I am signed in with username "USER" and password "PASSWORD"
     And I am on the "inventory" page
     When I select "create new deck"
+    Then I enter a "deck name"
+    When I press "select cards"
     Then I add cards to the deck
     And I press the "create new deck" button
     Then I am back again on the "inventory" page
