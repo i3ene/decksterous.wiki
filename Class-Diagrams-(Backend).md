@@ -12,3 +12,6 @@ Since we are working with `Express.js` our structure centralizes on the `Routes`
 
 ## Middleware
 ![Middleware](https://i3ene.github.io/decksterous/diagrams/middleware_class_diagram.drawio.svg)
+
+## Utils
+![Utils](https://i3ene.github.io/decksterous/diagrams/utils_class_diagram.drawio.svg)
