@@ -1,8 +1,8 @@
-### Information
+# Information
 Angular and Nodejs communicate between each other with the help of the HTTP Client. Together they represent the controller of our architecture. The resulting templates of Angular create our view and MariaDB as our database maintains our models.
 
-### MVC
+## MVC
 ![MVC](https://i3ene.github.io/decksterous/diagrams/architecture.drawio.svg)
 
-### Models
+## Models
 ![Models](https://i3ene.github.io/decksterous/diagrams/database_models.drawio.svg)
