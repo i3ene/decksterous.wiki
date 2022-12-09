@@ -3,7 +3,7 @@
 Decksterous is a web application realized with [Node.js](https://nodejs.org/) as a backend service. It will be powered with [Express.js](https://expressjs.com/) for web capability (like HTTP) and [Socket.io](https://socket.io/) for WebSocket handling. We are going to use [MariaDB](https://mariadb.org/) as our database for all data that needs to be stored.
 
 ### Frontend
-The frontend is going to be designed in [TypeScript](https://www.typescriptlang.org/) with the [Angular](https://angular.io/) and [Material](https://material.angular.io/) framework. The whole art design of our game will be created with the help of an image generation AI such as [Stable Diffusion](https://stability.ai/blog/stable-diffusion-public-release).
+The frontend is going to be designed in [TypeScript](https://www.typescriptlang.org/) with the [Angular](https://angular.io/) and [Material](https://material.angular.io/) framework. The whole art design of our game will be created with the help of an image generation AI such as [Stable Diffusion](https://stability.ai/blog/stable-diffusion-public-release). Our gameplay will be run with [Three.js](https://threejs.org/) as a renderer.
 
 ![Stack](https://blog.decksterous.digital/content/images/size/w1000/2022/10/Screenshot-2022-10-08-182754.png)
 
