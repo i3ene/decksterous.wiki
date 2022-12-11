@@ -23,7 +23,7 @@ This document describes the technical architecture of the LogicGame project, inc
 
 ## References 
 
-| Title                         | link                                     |
+| Title                         | Link                                     |
 |-------------------------------|------------------------------------------|
 | SRS                           | [Software-Requirements-Specification](https://github.com/i3ene/decksterous/wiki/Software-Requirements-Specification) |
 | UCS draw level selector       | !link! |
