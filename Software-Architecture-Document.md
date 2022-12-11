@@ -42,6 +42,8 @@ This document contains the goals and constraints as well as the logical, deploym
 
 Every object is a separate entity and therefore no typical architecture is represented by Unity. The used architecture is the component architecture. The architecture with the most similarities for one entity would be MVC. The code represents the controller and the in-game objects can be compared to the view in MVC.
 
+MVC AND MODELS HERE
+
 ## Architectural Goals and Constraints  
 
 The final goal for this game project would be having multiple levels that can be selected and played. We want to have an overview where you can select the level.   
