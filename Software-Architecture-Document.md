@@ -18,7 +18,6 @@ This document describes the technical architecture of the LogicGame project, inc
 | VCS|	Version control system |
 |n/a	|not applicable |
 | tbd |	to be determined|
-| API         | Application programming interface |
 
 
 
