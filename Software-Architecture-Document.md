@@ -1,5 +1,3 @@
-# Software Architecture Document  
-
 ## Introduction 
 
 ### Purpose 
