@@ -25,7 +25,7 @@ This document describes the technical architecture of the LogicGame project, inc
 
 | Title                         | link                                     |
 |-------------------------------|------------------------------------------|
-| SRS                           | https://github.com/tim-far/LogicGame/blob/master/Documentation/Software%20Requirements%20Specification.md |
+| SRS                           | [Software-Requirements-Specification](https://github.com/i3ene/decksterous/wiki/Software-Requirements-Specification) |
 | UCS draw level selector              | https://github.com/tim-far/LogicGame/blob/master/Documentation/UCS%20draw%20level%20selector.md |
 | UCS draw level		| https://github.com/tim-far/LogicGame/blob/master/Documentation/UCS%20draw%20level.md	|
 | UCS load level		| https://github.com/tim-far/LogicGame/blob/master/Documentation/UCS%20load%20level.md  |
