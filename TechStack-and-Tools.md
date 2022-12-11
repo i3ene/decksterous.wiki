@@ -13,5 +13,6 @@ The frontend is going to be designed in [TypeScript](https://www.typescriptlang.
 For our project we make use of GitHub for version control and YouTrack for time tracking. Two members of our team use IntelliJ and one uses Visual Studio Code as their IDE. For code formatting we use [Prettier ](https://prettier.io/)for a standard format style. We talked about our Tech-Stack already in the last post ["About Decksterous"](https://blog.decksterous.digital/about-decksterous/).
 
 ### Additional Tools
+- SVG Editor: [Draw.io](https://www.diagrams.net/blog/move-diagrams-net)
 - 3D Modelling: [Figuro](https://figuro.io/Designer)
 - 3D Environment: Three.js [editor](https://threejs.org/editor/)
