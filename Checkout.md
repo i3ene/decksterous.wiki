@@ -15,3 +15,12 @@
     }
 }
 ```
+
+## Start
+From to the projects root directory run:
+
+#### Frontend
+`ng serve` (Angular Devserver with Webpack)
+
+#### Backend
+`npm run api` (Node.js with ts-node for TypeScript)
