@@ -40,9 +40,13 @@ This document contains the goals and constraints as well as the logical, deploym
 
 ## Architectural Representation  
 
-Every object is a separate entity and therefore no typical architecture is represented by Unity. The used architecture is the component architecture. The architecture with the most similarities for one entity would be MVC. The code represents the controller and the in-game objects can be compared to the view in MVC.
+Angular and Nodejs communicate between each other with the help of the HTTP Client. Together they represent the controller of our architecture. The resulting templates of Angular create our view and MariaDB as our database maintains our models.
 
-MVC AND MODELS HERE
+### MVC
+![MVC](https://i3ene.github.io/decksterous/diagrams/architecture.drawio.svg)
+
+### Models
+![Models](https://i3ene.github.io/decksterous/diagrams/database_models.drawio.svg)
 
 ## Architectural Goals and Constraints  
 
