@@ -15,7 +15,7 @@ Other additions to the game will be:
 - a story mode where you play against AI enemies
 - and much more...
 
-(You can read up on everything in our [Blog Post](https://blog.decksterous.digital/about-decksterous/))
+(You can read up on everything in our [Blog](https://blog.decksterous.digital))
 
 ## Information
 Diagrams may be broken if viewed directly/in a seperate browser tab. Some browsers have problems displaying the position of text correctly from SVG files made with [Draw.io](https://www.diagrams.net/blog/move-diagrams-net).
