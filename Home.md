@@ -18,4 +18,4 @@ Other additions to the game will be:
 (You can read up on everything in our [Blog](https://blog.decksterous.digital))
 
 ## Information
-Diagrams may be broken if viewed directly/in a seperate browser tab. Some browsers have problems displaying the position of text correctly from SVG files made with [Draw.io](https://www.diagrams.net/blog/move-diagrams-net).
+Diagrams may be broken if viewed directly/in a seperate browser tab. Some browsers have problems displaying the position of text correctly from SVG files made with [Draw.io](https://www.diagrams.net/blog/move-diagrams-net). Please view or download diagrams directly from our [repository folder](https://github.com/i3ene/decksterous/tree/gh-pages/diagrams).
