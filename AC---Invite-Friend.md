@@ -1,25 +1,23 @@
 # 1 Invite Friend
-Trading operation
+Inviting friend operation
 
 ## 1.1 Brief Description
-Every user has the option to trade items from their friend list. A connection between two players is required for this action.
+Every user has the option to send friend invites to other players
 
-- cards and friends needed
-- description: trade items
-- location: inside the friend list, there will be a 'trade' button
-- time: whenever two users are willing to trade some of their items 
+- account needed
+- description: send a friend invite
+- location: inside the profile page dropdown, there will be a search field. There you can search for users and send friend requests.
+- time: whenever a user wants to. But in order to have a successful friend request, the other player has to accept it.
 
 
 # 2 Flow of Events
 ## 2.1 Basic Flow
-- User clicks on the 'friend list' button
-- User clicks on the 'trade items' button next to a friend
-- User sees their friends and can select one of them
-- The friend receives a 'trade'-request they can accept or decline
-- Friend accepts the request
-- Users can select items out of their inventory and see the selections displayed in real-time.
-- Both users click on the 'accept trade' button
-- User has acquired items now in their inventory
+- The User clicks on the three dots in the top right corner
+- The User sees the friends who are online and a search field below
+- The User types in the username of the player they want to add and clicks on 'invite'
+- The other player receives a friend request they can accept or decline
+- The User accepts the request
+- Both users are now friends and have other options available (e.g. trading items)
 
 ### 2.1.1 Activity Diagram
 
@@ -34,7 +32,7 @@ Every user has the option to trade items from their friend list. A connection be
 Feature: trade items
 
   As a signed-in user
-  I want to trade items with my friends
+  I want to send a friend request
 
   Background:
     And I am on the homepage
@@ -42,34 +40,21 @@ Feature: trade items
   Scenario: select a friend for trading
     Given I am signed in with username "USER" and password "PASSWORD"
     And I am on the "main" page
-    When I press the "friend list" button
-    Then I am on the "friend list" page
-    When I press the "trade items" button
-    Then I am on the "trade items" page
-    When I select a friend listed on this page
-    Then they will receive a 'trade'-request
+    When I press the three dots in the top right corner
+    Then a dropdown is showing
+    When I press the "search" text field
+    Then I am able to type in a username and press the "invite"-button
+    Then they will receive a friend request
   
 Scenario: friend refuses the request
     Given the friend is refusing the request
-    Then I will receive a pop-up
-    Where I get informed that the request was declined
-
-
+    Then the pending friend request in the profile page gets deleted
+  
 Scenario: friend accepts request
     Given the friend is accepting the request
-    Both players will see the trade menu
-    Where I can select the cards I want to trade
-    And I see the cards my friend selects
-
-
-Scenario: either player aborts the trade action
-    Given either player clicks on the 'cancel trade' button
-    Then both users receive a pop-up which says 'Trade cancelled'
-
-Scenario: both players click on the 'accept trade' button
-    Given both players click on the 'accept trade' button
-    Then I will receive a pop-up which says 'Trade successfully'
-    And I can find my new items in the inventory
+    Both players will see each other in the profile tab as friends
+    Where they are able to trade cards
+    
 ```
 
 ## 2.2 Alternative Flows
