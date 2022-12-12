@@ -2,7 +2,7 @@
 
 
 ## 1.1 Brief Description
-Every user can create new decks with the already-owned cards. It is possible to create different decks for different game modes.
+Every user can create new decks with the already-owned cards. It is possible to create different card decks for each game mode.
 
 
 - required resources (must have, optional) ??
@@ -53,9 +53,17 @@ Feature: Create new decks
     Then I enter a "deck name"
     When I press "select cards"
     Then I add cards to the deck
-    And I press the "create new deck" button
-    Then I am back again on the "inventory" page
+    And I press the "save" button
+    Then the deck is saved inside the inventory
     And I receive a "success" message
+
+Scenario: enter invalid deck name
+   Given I am signed in with username "USER" and password "PASSWORD"
+   And I am on the "inventory" page
+   When I select "create new deck"
+   And I enter a deck name
+   Then I receive an error 
+   And I can enter a different deck name
 
  
 ```
