@@ -28,7 +28,7 @@ This document describes the technical architecture of the LogicGame project, inc
 | SRS                           | [Software Requirements Specification](https://github.com/i3ene/decksterous/wiki/Software-Requirements-Specification) |
 | UCS Create new Decks          | [Create new Decks](https://github.com/i3ene/decksterous/wiki/UC---Create-new-Decks) |
 | UCS Trade Items		| [Trade Items](https://github.com/i3ene/decksterous/wiki/UC---Trade-Items) |
-| UCS 3		                | !link! |
+| UCS 3		                | [Invite Friend](https://github.com/i3ene/decksterous/wiki/UC---Invite-Friend) |
 | Mock-up Create new Decks      | [Mockup - Create new Decks](https://github.com/i3ene/decksterous/wiki/UC---Create-new-Decks#212-mock-up) |
 | Mock-up Trade Items           | [Mockup - Trade Items](https://github.com/i3ene/decksterous/wiki/UC---Trade-Items#212-mock-up) |
 | Mock-up 3                     | !link! |
