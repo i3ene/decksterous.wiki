@@ -72,9 +72,11 @@ to upgrade your cards.
 
 ### 2.3 Technology Stack
 
-The technology we use is:
+![Stack](https://blog.decksterous.digital/content/images/size/w1000/2022/10/Screenshot-2022-10-08-182754.png)
 
-Backend:
+#### Backend
+Decksterous is a web application realized with [Node.js](https://nodejs.org/) as a backend service. It will be powered with [Express.js](https://expressjs.com/) for web capability (like HTTP) and [Socket.io](https://socket.io/) for WebSocket handling. We are going to use [MariaDB](https://mariadb.org/) as our database for all data that needs to be stored.
+
 - Node.js which will be powered by:
 - Express.js for web capability
 - Socket.io for WebSocket handling
@@ -82,21 +84,35 @@ Backend:
 - JWT (JSON Web Token) for authentication
 - MariaDB for storing data
 
-Frontend:
+#### Frontend
+The frontend is going to be designed in [TypeScript](https://www.typescriptlang.org/) with the [Angular](https://angular.io/) and [Material](https://material.angular.io/) framework. The whole art design of our game will be created with the help of an image generation AI such as [Stable Diffusion](https://stability.ai/blog/stable-diffusion-public-release). Our gameplay will be run with [Three.js](https://threejs.org/) as a renderer.
+
 - TypeScript with:
 - Angular framework
 - Material Design framework
 - Socket.IO Client for WebSocket
 
-IDE:
-- IntelliJ and Visual Studio Code
+#### IDE
+Two members of our team use IntelliJ and one uses Visual Studio Code as their IDE.
 
-Project Management:
+- IntelliJ
+- Visual Studio Code
+
+#### Project Management
+For our project we make use of GitHub for version control and YouTrack for time tracking.
+
 - YouTrack
 - GitHub
 - Discord
 
-Deployment:
+#### Tools
+For code formatting we use [Prettier](https://prettier.io/) for a standard format style.
+
+- SVG Editor: [Draw.io](https://www.diagrams.net/blog/move-diagrams-net)
+- 3D Modelling: [Figuro](https://figuro.io/Designer)
+- 3D Environment: Three.js [editor](https://threejs.org/editor/)
+
+#### Deployment
 - tbd
 
 ## 3. Specific Requirements
