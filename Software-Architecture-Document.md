@@ -145,7 +145,9 @@ tbd
 
 # Use-Case View  
 
-tbd
+- https://github.com/i3ene/decksterous/wiki/UC:-Create-new-Decks
+- https://github.com/i3ene/decksterous/wiki/UC:-Invite-Friend
+- https://github.com/i3ene/decksterous/wiki/UC:-Trade-Items
 
 ## Use-Case Realizations 
 
