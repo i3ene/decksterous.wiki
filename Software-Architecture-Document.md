@@ -36,7 +36,7 @@ This document contains the goals and constraints as well as the logical, deploym
 
 # Architectural Representation  
 
-Angular and Nodejs communicate between each other with the help of the HTTP Client. Together they represent the controller of our architecture. The resulting templates of Angular create our view and MariaDB as our database maintains our models.
+Angular and Nodejs communicate with each other with the help of the HTTP Client. Together they represent the controller of our architecture. The resulting templates of Angular create our view and MariaDB as our database maintains our models.
 
 ## MVC
 ![MVC](https://i3ene.github.io/decksterous/diagrams/architecture.drawio.svg)
@@ -47,8 +47,8 @@ Angular and Nodejs communicate between each other with the help of the HTTP Clie
 ![Models](https://i3ene.github.io/decksterous/diagrams/database_models.drawio.svg)
 
 ### Frontend
-Since Angular is fully oriented about its import/export framework, the entry point of everything is `app.module`. Therefor everything needs to export to or import from `AppModule`. The diagrams are done by hand, since tools to generate these diagrams do not really exist for an Angular environment and/or break.\
-Components and Features that are not yet implented are displayed as simple objects with no attributes or methods.
+Since Angular is fully oriented about its import/export framework, the entry point of everything is `app.module`. Therefore everything needs to export to or import from `AppModule`. The diagrams are done by hand since tools to generate these diagrams do not really exist for an Angular environment and/or break.\
+Components and Features that are not yet implemented are displayed as simple objects with no attributes or methods.
 
 #### App
 ![App](https://i3ene.github.io/decksterous/diagrams/app_class_diagram.drawio.svg)
@@ -80,6 +80,64 @@ Since we are working with `Express.js` our structure centralizes on the `Routes`
 
 #### Game
 ![Game](https://i3ene.github.io/decksterous/diagrams/game_class_diagram.drawio.svg)
+
+## Authentication
+### How do we use Authentication?
+To identify the user we generate a "JSON Web Token (JWT)" on login and add this to every request HEAD with `x-access-token`.
+
+#### Frontend
+Login request body payload:
+```json
+{
+   "name": "MyName"
+   "password": "MyPassword"
+}
+```
+Login sequence:
+```mermaid
+sequenceDiagram
+    participant Client
+    participant API
+    participant Database
+    Client->>+API: Login Request
+    API->>+Database: Get User
+    Database-->>-API: User Result
+    API->>API: Check Password
+    API-->>-Client: Send JWT
+    Client->>Client: Store Token
+```
+
+#### Backend
+Any backend process with authentication needed:
+```mermaid
+sequenceDiagram
+    participant Client
+    participant API
+    Client->>+API: Any Request
+    API->>API: Verify Token
+    API->>API: Retrieve User Information
+    API->>API: Process Request
+    API-->>-Client: Any Response
+```
+
+## Testing
+We use "Behaviour Driven Development (BDD)" and therefore "Gherkin" files for defining and running our tests. You can read up on some test scenarios in our "Use Cases".
+
+### Environments
+- [Cucumber](https://cucumber.io/) "Behaviour Driven Development (BDD)" tool
+- [Protractor](https://www.protractortest.org/#/) "end-to-end (e2e)" test framework
+- [protractor-cucumber-framework](https://www.npmjs.com/package/protractor-cucumber-framework) for angular - [Guide](https://codeburst.io/bdd-with-angular-and-cucumberjs-8cb4c33c2dff)
+- [Chai](https://www.chaijs.com/api/assert/) assertion tests
+
+---
+
+> "A common mistake that people make when trying to design \
+> &ensp;something completely foolproof is to underestimate the ingenuity \
+> &ensp;of complete fools." \
+> \
+> ~ Douglas Adams, 'Mostly Harmless'
+
+
 
 # Architectural Goals and Constraints  
 
