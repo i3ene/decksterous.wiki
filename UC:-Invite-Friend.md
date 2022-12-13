@@ -25,7 +25,8 @@ Every user has the option to send friend invites to other players
 
 ### 2.1.2 Mock-up
 
-![Mockup](https://i3ene.github.io/decksterous/diagrams/mockup_trade_items.svg)
+![Mockup](https://i3ene.github.io/decksterous/diagrams/mockup_friend_list.svg)
+![Mockup](https://i3ene.github.io/decksterous/diagrams/mockup_friend_list_search.svg)
 
 ### 2.1.3 Narrative
 ```gherkin
