@@ -86,8 +86,7 @@ Since we are working with `Express.js` our structure centralizes on the `Routes`
 
 # Architectural Goals and Constraints  
 
-The final goal for this game project would be having multiple levels that can be selected and played. We want to have an overview where you can select the level.   
-Every level is supposed to be different. The higher the level the more difficult it should be. 
+tbd
 
 # Use-Case View  
 
@@ -101,19 +100,25 @@ n/a
 # Logical View  
 
 ## Overview
+
 tbd
 
-## Architecturally Significant Design Packages 
+## Architecturally Significant Design Packages
+
 tbd
 
-# Deployment View  
+# Deployment View
+
 tbd
 
 # Implementation View
+
 n/a
 
 # Design Patterns
+
 tbd
 
 # Metrics
+
 tbd
