@@ -124,14 +124,11 @@ The backend is also written with TypeScript. This contains all the core function
 
 # 4. Use-Case View  
 
-- https://github.com/i3ene/decksterous/wiki/UC:-Create-new-Decks
-- https://github.com/i3ene/decksterous/wiki/UC:-Invite-Friend
-- https://github.com/i3ene/decksterous/wiki/UC:-Trade-Items
+![Diagram](https://i3ene.github.io/decksterous/diagrams/use_case_diagram.drawio.svg)
 
 ## 4.1 Use-Case Realizations 
 
 n/a
-
  
 # 5. Logical View  
 
@@ -183,14 +180,14 @@ sequenceDiagram
 
 ## 5.3 Architecturally Significant Design Packages
 
-tbd
+Currently, we do not have a proper diagram which showcases both system class diagrams together because we could find a way to generate a class diagram out of the Angular components. You can view the seperated implementation in [8.3 Class Diagrams](#83-class-diagrams).
 
 # 6. Process View
 n/a
 
 # 7. Deployment View
 
-tbd
+Currently, there are no deployments. We are still developing the technologies and logic needed to fully interact with all functionalities. Until the first working prototype there are no deployments planned.
 
 # 8. Implementation View
 
