@@ -87,13 +87,25 @@ This document contains the goals and constraints as well as the logical, deploym
 
 # 2. Architectural Representation  
 
+The general architectural structure for Decksterous can be split into a frontend and backend. The frontend implements the user interface and the interaction with the backend functionalities. The backend instance will provide all client data needed. Additionally, the backend contains the complex game logic for handling player interaction to restrain "cheating". The following UML diagram gives a simple architectural overview over everything:
+
+![View]()
+
+The frontend internally follows the MVVM pattern, which can be depicted as following.
+This pattern connects the View and the Model via two-way data bindings. Actual DOM manipulations and output formatting are abstracted away into Directives and Filters
+This pattern separates the View components again into a functional part (the ViewModel) and a purely representational part (View) while the model remains analogous to the back end.
+
+![MVVM]()
+
+The backend itself doesn't use a framework like that, we created an appropriate structure which is realized via TypeScript Classes and ES Models via these models we let them work with each other.
+
 Angular and Nodejs communicate with each other with the help of the HTTP Client. Together they represent the controller of our architecture. The resulting templates of Angular create our view and MariaDB as our database maintains our models.
 
 # 3. Architectural Goals and Constraints  
 
-### MVC
+### MVVM
 
-As mentioned in chapter two, frontend and backend are using the MVC pattern. This is the way how a SPA is normally set up.
+As mentioned in chapter two, frontend and backend are using the MVVM pattern. This is the way how a SPA is normally set up.
 
 ### Frontend
 
@@ -101,7 +113,7 @@ The desktop application is written in TypeScript (superset of JavaScript). Angul
 
 - Model: Classes modelled after/by backend classes
 - View: Activities
-- Controller: Interchangeable functionallities and network operations
+- ViewModel: Specific functionalities and network operations
 
 ### Backend
 
@@ -120,6 +132,8 @@ n/a
 ## 5.1 Overview
 
 Our controller is built out of Angular and Node.js. The HttpClient makes communication between the frontend (Angular) and the backend (Node.js) possible.
+
+## MVC
 
 ![MVC](https://i3ene.github.io/decksterous/diagrams/architecture.drawio.svg)
 
