@@ -62,7 +62,7 @@ Components and Features that are not yet implemented are displayed as simple obj
 ![Models](https://i3ene.github.io/decksterous/diagrams/models_class_diagram.drawio.svg)
 
 ### Backend
-Since we are working with `Express.js` our structure centralizes on the `Routes`. There `Controllers`, `Middleware` and `Database Models` come together.
+Since we are working with `Express.js` our structure centralizes on the `Routes`, where `Controllers`, `Middleware` and `Database Models` come together.
 
 #### Server
 ![Server](https://i3ene.github.io/decksterous/diagrams/api_class_diagram.drawio.svg)
