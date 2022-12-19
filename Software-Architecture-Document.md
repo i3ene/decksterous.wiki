@@ -59,6 +59,7 @@ This document describes the technical architecture of the LogicGame project, inc
 | SRS       |	Software requirements specification |
 | UC	|Use case |
 | VCS|	Version control system |
+| SPA | Single Page Application |
 |n/a	|not applicable |
 | tbd |	to be determined|
 
@@ -105,7 +106,21 @@ We use "Behaviour Driven Development (BDD)" and therefore "Gherkin" files for de
 
 # 3. Architectural Goals and Constraints  
 
-tbd
+### MVC
+
+As mentioned in chapter two, frontend and backend are using the MVC pattern. This is the way how a SPA is normally set up.
+
+### Frontend
+
+The desktop application is written in TypeScript (superset of JavaScript). Angular is structured for SPAs and therfore retrieves data from the backend.
+
+- Model: Classes modelled after/by backend classes
+- View: Activities
+- Controller: Interchangeable functionallities and network operations
+
+### Backend
+
+The backend is also written with TypeScript. This contains all the core functionalities for our game logic and manages our models. It delivers data to the frontend applications to be displayed.
 
 # 4. Use-Case View  
 
