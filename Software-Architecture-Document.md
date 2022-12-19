@@ -41,87 +41,6 @@ This document contains the goals and constraints as well as the logical, deploym
 
 Angular and Nodejs communicate with each other with the help of the HTTP Client. Together they represent the controller of our architecture. The resulting templates of Angular create our view and MariaDB as our database maintains our models.
 
-
-
-## Class Diagrams
-
-### Database Models
-![Models](https://i3ene.github.io/decksterous/diagrams/database_models.drawio.svg)
-
-### Frontend
-Since Angular is fully oriented about its import/export framework, the entry point of everything is `app.module`. Therefore everything needs to export to or import from `AppModule`. The diagrams are done by hand since tools to generate these diagrams do not really exist for an Angular environment and/or break.\
-Components and Features that are not yet implemented are displayed as simple objects with no attributes or methods.
-
-#### App
-![App](https://i3ene.github.io/decksterous/diagrams/app_class_diagram.drawio.svg)
-
-#### Services
-![Services](https://i3ene.github.io/decksterous/diagrams/services_class_diagram.drawio.svg)
-
-#### Models
-![Models](https://i3ene.github.io/decksterous/diagrams/models_class_diagram.drawio.svg)
-
-### Backend
-Since we are working with `Express.js` our structure centralizes on the `Routes`, where `Controllers`, `Middleware` and `Database Models` come together.
-
-#### Server
-![Server](https://i3ene.github.io/decksterous/diagrams/api_class_diagram.drawio.svg)
-
-#### Routes
-![Routes](https://i3ene.github.io/decksterous/diagrams/routes_class_diagram.drawio.svg)
-
-#### Controllers
-![Controllers](https://i3ene.github.io/decksterous/diagrams/controllers_class_diagram.drawio.svg)
-
-#### Middleware
-![Middleware](https://i3ene.github.io/decksterous/diagrams/middleware_class_diagram.drawio.svg)
-
-#### Utils
-![Utils](https://i3ene.github.io/decksterous/diagrams/utils_class_diagram.drawio.svg)
-
-
-#### Game
-![Game](https://i3ene.github.io/decksterous/diagrams/game_class_diagram.drawio.svg)
-
-## Authentication
-### How do we use Authentication?
-To identify the user we generate a "JSON Web Token (JWT)" on login and add this to every request HEAD with `x-access-token`.
-
-#### Frontend
-Login request body payload:
-```json
-{
-   "name": "MyName"
-   "password": "MyPassword"
-}
-```
-Login sequence:
-```mermaid
-sequenceDiagram
-    participant Client
-    participant API
-    participant Database
-    Client->>+API: Login Request
-    API->>+Database: Get User
-    Database-->>-API: User Result
-    API->>API: Check Password
-    API-->>-Client: Send JWT
-    Client->>Client: Store Token
-```
-
-#### Backend
-Any backend process with authentication needed:
-```mermaid
-sequenceDiagram
-    participant Client
-    participant API
-    Client->>+API: Any Request
-    API->>API: Verify Token
-    API->>API: Retrieve User Information
-    API->>API: Process Request
-    API-->>-Client: Any Response
-```
-
 ## Testing
 We use "Behaviour Driven Development (BDD)" and therefore "Gherkin" files for defining and running our tests. You can read up on some test scenarios in our "Use Cases".
 
@@ -165,7 +84,44 @@ Our controller is built out of Angular and Node.js. The HttpClient makes communi
 ## MVC
 ![MVC](https://i3ene.github.io/decksterous/diagrams/architecture.drawio.svg)
 
-tbd
+## Authentication
+### How do we use Authentication?
+To identify the user we generate a "JSON Web Token (JWT)" on login and add this to every request HEAD with `x-access-token`.
+
+#### Frontend
+Login request body payload:
+```json
+{
+   "name": "MyName"
+   "password": "MyPassword"
+}
+```
+Login sequence:
+```mermaid
+sequenceDiagram
+    participant Client
+    participant API
+    participant Database
+    Client->>+API: Login Request
+    API->>+Database: Get User
+    Database-->>-API: User Result
+    API->>API: Check Password
+    API-->>-Client: Send JWT
+    Client->>Client: Store Token
+```
+
+#### Backend
+Any backend process with authentication needed:
+```mermaid
+sequenceDiagram
+    participant Client
+    participant API
+    Client->>+API: Any Request
+    API->>API: Verify Token
+    API->>API: Retrieve User Information
+    API->>API: Process Request
+    API-->>-Client: Any Response
+```
 
 ## Architecturally Significant Design Packages
 
@@ -177,7 +133,45 @@ tbd
 
 # Implementation View
 
-n/a
+## Class Diagrams
+
+### Database Models
+![Models](https://i3ene.github.io/decksterous/diagrams/database_models.drawio.svg)
+
+### Frontend
+Since Angular is fully oriented about its import/export framework, the entry point of everything is `app.module`. Therefore everything needs to export to or import from `AppModule`. The diagrams are done by hand since tools to generate these diagrams do not really exist for an Angular environment and/or break.\
+Components and Features that are not yet implemented are displayed as simple objects with no attributes or methods.
+
+#### App
+![App](https://i3ene.github.io/decksterous/diagrams/app_class_diagram.drawio.svg)
+
+#### Services
+![Services](https://i3ene.github.io/decksterous/diagrams/services_class_diagram.drawio.svg)
+
+#### Models
+![Models](https://i3ene.github.io/decksterous/diagrams/models_class_diagram.drawio.svg)
+
+### Backend
+Since we are working with `Express.js` our structure centralizes on the `Routes`, where `Controllers`, `Middleware` and `Database Models` come together.
+
+#### Server
+![Server](https://i3ene.github.io/decksterous/diagrams/api_class_diagram.drawio.svg)
+
+#### Routes
+![Routes](https://i3ene.github.io/decksterous/diagrams/routes_class_diagram.drawio.svg)
+
+#### Controllers
+![Controllers](https://i3ene.github.io/decksterous/diagrams/controllers_class_diagram.drawio.svg)
+
+#### Middleware
+![Middleware](https://i3ene.github.io/decksterous/diagrams/middleware_class_diagram.drawio.svg)
+
+#### Utils
+![Utils](https://i3ene.github.io/decksterous/diagrams/utils_class_diagram.drawio.svg)
+
+
+#### Game
+![Game](https://i3ene.github.io/decksterous/diagrams/game_class_diagram.drawio.svg)
 
 # Design Patterns
 
