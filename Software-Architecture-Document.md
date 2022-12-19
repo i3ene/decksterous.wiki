@@ -160,6 +160,8 @@ n/a
 
 ## Overview
 
+Our controller is built out of Angular and Node.js. The HttpClient makes communication between the frontend (Angular) and the backend (Node.js) possible.
+
 ## MVC
 ![MVC](https://i3ene.github.io/decksterous/diagrams/architecture.drawio.svg)
 
