@@ -90,13 +90,13 @@ This document contains the goals and constraints as well as the logical, deploym
 
 The general architectural structure for Decksterous can be split into a frontend and backend. The frontend implements the user interface and the interaction with the backend functionalities. The backend instance will provide all client data needed. Additionally, the backend contains the complex game logic for handling player interaction to restrain "cheating". The following UML diagram gives a simple architectural overview over everything:
 
-![View]()
+![View](https://i3ene.github.io/decksterous/diagrams/view_frontend_backend.drawio.svg)
 
 The frontend internally follows the MVVM pattern, which can be depicted as following.
 This pattern connects the View and the Model via two-way data bindings. Actual DOM manipulations and output formatting are abstracted away into Directives and Filters
 This pattern separates the View components again into a functional part (the ViewModel) and a purely representational part (View) while the model remains analogous to the back end.
 
-![MVVM]()
+![MVVM](https://i3ene.github.io/decksterous/diagrams/mvvm_angular.drawio.svg)
 
 The backend itself doesn't use a framework like that, we created an appropriate structure which is realized via TypeScript Classes and ES Models via these models we let them work with each other.
 
