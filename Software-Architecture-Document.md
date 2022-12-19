@@ -1,14 +1,16 @@
-# Introduction 
 
-## Purpose 
+
+# 1. Introduction 
+
+## 1.1 Purpose 
 
 This document provides a comprehensive architectural overview of the system, using a number of different architectural views to depict different aspects of the system. It is intended to capture and convey the significant architectural decisions which have been made on the system. 
 
-## Scope 
+## 1.2 Scope 
 
 This document describes the technical architecture of the LogicGame project, including the classes and use cases. 
 
-## Definitions, Acronyms, and Abbreviations 
+## 1.3 Definitions, Acronyms, and Abbreviations 
 
 | Abbrevation | Description                       |
 |-------------|-----------------------------------|
@@ -21,7 +23,7 @@ This document describes the technical architecture of the LogicGame project, inc
 
 
 
-## References 
+## 1.4 References 
 
 | Title                         | Link                                     |
 |-------------------------------|------------------------------------------|
@@ -33,18 +35,18 @@ This document describes the technical architecture of the LogicGame project, inc
 
 
 
-## Overview 
+## 1.5 Overview 
 
 This document contains the goals and constraints as well as the logical, deployment and implementation.
 
-# Architectural Representation  
+# 2. Architectural Representation  
 
 Angular and Nodejs communicate with each other with the help of the HTTP Client. Together they represent the controller of our architecture. The resulting templates of Angular create our view and MariaDB as our database maintains our models.
 
-## Testing
+## 2.1 Testing
 We use "Behaviour Driven Development (BDD)" and therefore "Gherkin" files for defining and running our tests. You can read up on some test scenarios in our "Use Cases".
 
-### Environments
+### 2.1.1 Environments
 - [Cucumber](https://cucumber.io/) "Behaviour Driven Development (BDD)" tool
 - [Protractor](https://www.protractortest.org/#/) "end-to-end (e2e)" test framework
 - [protractor-cucumber-framework](https://www.npmjs.com/package/protractor-cucumber-framework) for angular - [Guide](https://codeburst.io/bdd-with-angular-and-cucumberjs-8cb4c33c2dff)
@@ -60,31 +62,31 @@ We use "Behaviour Driven Development (BDD)" and therefore "Gherkin" files for de
 
 
 
-# Architectural Goals and Constraints  
+# 3. Architectural Goals and Constraints  
 
 tbd
 
-# Use-Case View  
+# 4. Use-Case View  
 
 - https://github.com/i3ene/decksterous/wiki/UC:-Create-new-Decks
 - https://github.com/i3ene/decksterous/wiki/UC:-Invite-Friend
 - https://github.com/i3ene/decksterous/wiki/UC:-Trade-Items
 
-## Use-Case Realizations 
+## 4.1 Use-Case Realizations 
 
 n/a
 
  
-# Logical View  
+# 5. Logical View  
 
-## Overview
+## 5.1 Overview
 
 Our controller is built out of Angular and Node.js. The HttpClient makes communication between the frontend (Angular) and the backend (Node.js) possible.
 
-## MVC
 ![MVC](https://i3ene.github.io/decksterous/diagrams/architecture.drawio.svg)
 
 ## Authentication
+
 ### How do we use Authentication?
 To identify the user we generate a "JSON Web Token (JWT)" on login and add this to every request HEAD with `x-access-token`.
 
@@ -123,17 +125,28 @@ sequenceDiagram
     API-->>-Client: Any Response
 ```
 
-## Architecturally Significant Design Packages
+## 5.3 Architecturally Significant Design Packages
 
 tbd
 
-# Deployment View
+# 6. Process View
+n/a
+
+# 7. Deployment View
 
 tbd
 
-# Implementation View
+# 8. Implementation View
 
-## Class Diagrams
+## 8.1 Overview
+
+n/a
+
+## 8.2 Layers
+
+n/a
+
+## 8.3 Class Diagrams
 
 ### Database Models
 ![Models](https://i3ene.github.io/decksterous/diagrams/database_models.drawio.svg)
@@ -173,10 +186,14 @@ Since we are working with `Express.js` our structure centralizes on the `Routes`
 #### Game
 ![Game](https://i3ene.github.io/decksterous/diagrams/game_class_diagram.drawio.svg)
 
-# Design Patterns
+# 9. Data View
 
-tbd
+n/a
 
-# Metrics
+# 10. Design Patterns
 
-tbd
+n/a
+
+# 11. Quality/Metrics
+
+n/a
