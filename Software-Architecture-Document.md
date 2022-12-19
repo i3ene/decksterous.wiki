@@ -45,23 +45,24 @@
 
 ## 1.1 Purpose 
 
-This document provides a comprehensive architectural overview of the system, using a number of different architectural views to depict different aspects of the system. It is intended to capture and convey the significant architectural decisions which have been made on the system. 
+This document provides an overview of our software architecture. With several architectural views, it depicts different aspects of the system. It is intended to capture and convey the significant architectural decisions which have been made for the system.
 
 ## 1.2 Scope 
 
-This document describes the technical architecture of the LogicGame project, including the classes and use cases. 
+This document describes the technical architecture of the `Decksterous` project, including the classes and use cases. 
 
 ## 1.3 Definitions, Acronyms, and Abbreviations 
 
 | Abbrevation | Description                       |
 |-------------|-----------------------------------|
-| API         | Application programming interface |
-| SRS       |	Software requirements specification |
-| UC	|Use case |
-| VCS|	Version control system |
-| SPA | Single Page Application |
-|n/a	|not applicable |
-| tbd |	to be determined|
+| API	| Application programming interface |
+| SRS	| Software requirements specification |
+| UC	| Use case |
+| VCS	| Version control system |
+| SPA	| Single Page Application |
+| BDD	| Behaviour Driven Development |
+| n/a	| not applicable |
+| tbd	| to be determined |
 
 
 
@@ -79,30 +80,11 @@ This document describes the technical architecture of the LogicGame project, inc
 
 ## 1.5 Overview 
 
-This document contains the goals and constraints as well as the logical, deployment and implementation.
+This document contains the goals and constraints as well as the logical, deployment, implementation and data views of our application.
 
 # 2. Architectural Representation  
 
 Angular and Nodejs communicate with each other with the help of the HTTP Client. Together they represent the controller of our architecture. The resulting templates of Angular create our view and MariaDB as our database maintains our models.
-
-## 2.1 Testing
-We use "Behaviour Driven Development (BDD)" and therefore "Gherkin" files for defining and running our tests. You can read up on some test scenarios in our "Use Cases".
-
-### 2.1.1 Environments
-- [Cucumber](https://cucumber.io/) "Behaviour Driven Development (BDD)" tool
-- [Protractor](https://www.protractortest.org/#/) "end-to-end (e2e)" test framework
-- [protractor-cucumber-framework](https://www.npmjs.com/package/protractor-cucumber-framework) for angular - [Guide](https://codeburst.io/bdd-with-angular-and-cucumberjs-8cb4c33c2dff)
-- [Chai](https://www.chaijs.com/api/assert/) assertion tests
-
----
-
-> "A common mistake that people make when trying to design \
-> &ensp;something completely foolproof is to underestimate the ingenuity \
-> &ensp;of complete fools." \
-> \
-> ~ Douglas Adams, 'Mostly Harmless'
-
-
 
 # 3. Architectural Goals and Constraints  
 
@@ -183,7 +165,23 @@ sequenceDiagram
 Currently, we do not have a proper diagram which showcases both system class diagrams together because we could find a way to generate a class diagram out of the Angular components. You can view the seperated implementation in [8.3 Class Diagrams](#83-class-diagrams).
 
 # 6. Process View
-n/a
+
+## 6.1 Testing
+We use BDD and therefore "Gherkin" files for defining and running our tests. You can read up on some test scenarios in our [Use Cases](#14-references).
+
+### 6.1.1 Environments
+- [Cucumber](https://cucumber.io/) "Behaviour Driven Development (BDD)" tool
+- [Protractor](https://www.protractortest.org/#/) "end-to-end (e2e)" test framework
+- [protractor-cucumber-framework](https://www.npmjs.com/package/protractor-cucumber-framework) for angular - [Guide](https://codeburst.io/bdd-with-angular-and-cucumberjs-8cb4c33c2dff)
+- [Chai](https://www.chaijs.com/api/assert/) assertion tests
+
+---
+
+> "A common mistake that people make when trying to design \
+> &ensp;something completely foolproof is to underestimate the ingenuity \
+> &ensp;of complete fools." \
+> \
+> ~ Douglas Adams, 'Mostly Harmless'
 
 # 7. Deployment View
 
