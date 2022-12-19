@@ -25,10 +25,13 @@ This document describes the technical architecture of the LogicGame project, inc
 
 | Title                         | Link                                     |
 |-------------------------------|------------------------------------------|
+| Blog                          | [Decksterous Blog](https://blog.decksterous.digital/) |
 | SRS                           | [Software Requirements Specification](https://github.com/i3ene/decksterous/wiki/Software-Requirements-Specification) |
 | UC Create new Decks           | [Create new Decks](https://github.com/i3ene/decksterous/wiki/UC:-Create-new-Decks) |
 | UC Trade Items		| [Trade Items](https://github.com/i3ene/decksterous/wiki/UC:-Trade-Items) |
 | UC Invite Friend              | [Invite Friend](https://github.com/i3ene/decksterous/wiki/UC:-Invite-Friend) |
+
+
 
 ## Overview 
 
@@ -38,8 +41,7 @@ This document contains the goals and constraints as well as the logical, deploym
 
 Angular and Nodejs communicate with each other with the help of the HTTP Client. Together they represent the controller of our architecture. The resulting templates of Angular create our view and MariaDB as our database maintains our models.
 
-## MVC
-![MVC](https://i3ene.github.io/decksterous/diagrams/architecture.drawio.svg)
+
 
 ## Class Diagrams
 
@@ -157,6 +159,9 @@ n/a
 # Logical View  
 
 ## Overview
+
+## MVC
+![MVC](https://i3ene.github.io/decksterous/diagrams/architecture.drawio.svg)
 
 tbd
 
