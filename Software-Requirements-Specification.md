@@ -54,10 +54,10 @@ All information about a user itself is displayed here. This contains level, rank
 |-----------------------------------------------------------|:----------:|-------------------------|
 | [Decksterous Blog](https://blog.decksterous.digital/) | 21.10.2022 | Decksterous             |
 | [GitHub](https://github.com/i3ene/decksterous)     | 21.10.2022 | Decksterous             |
-| SRS                           | [Software Requirements Specification](https://github.com/i3ene/decksterous/wiki/Software-Requirements-Specification) |
-| UC Create new Decks           | [Create new Decks](https://github.com/i3ene/decksterous/wiki/UC:-Create-new-Decks) |
-| UC Trade Items		| [Trade Items](https://github.com/i3ene/decksterous/wiki/UC:-Trade-Items) |
-| UC Invite Friend              | [Invite Friend](https://github.com/i3ene/decksterous/wiki/UC:-Invite-Friend) |
+| [Software Requirements Specification](https://github.com/i3ene/decksterous/wiki/Software-Requirements-Specification) ||
+| [Create new Decks](https://github.com/i3ene/decksterous/wiki/UC:-Create-new-Decks) |
+| [Trade Items](https://github.com/i3ene/decksterous/wiki/UC:-Trade-Items) |
+| [Invite Friend](https://github.com/i3ene/decksterous/wiki/UC:-Invite-Friend) |
 
 ## 2. Overall Description
 
