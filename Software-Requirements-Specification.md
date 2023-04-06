@@ -55,9 +55,9 @@ All information about a user itself is displayed here. This contains level, rank
 | [Decksterous Blog](https://blog.decksterous.digital/) | 06.04.2023 | Decksterous             |
 | [GitHub](https://github.com/i3ene/decksterous)     | 06.04.2023 | Decksterous             |
 | [Software Requirements Specification](https://github.com/i3ene/decksterous/wiki/Software-Requirements-Specification) | 06.04.2023 | Decksterous             |
-| [Create new Decks](https://github.com/i3ene/decksterous/wiki/UC:-Create-new-Decks) | 06.04.2023 | Decksterous             |
-| [Trade Items](https://github.com/i3ene/decksterous/wiki/UC:-Trade-Items) | 06.04.2023 | Decksterous             |
-| [Invite Friend](https://github.com/i3ene/decksterous/wiki/UC:-Invite-Friend) | 06.04.2023 | Decksterous             |
+| [Create new Decks (Use-Case)](https://github.com/i3ene/decksterous/wiki/UC:-Create-new-Decks) | 06.04.2023 | Decksterous             |
+| [Trade Items (Use-Case)](https://github.com/i3ene/decksterous/wiki/UC:-Trade-Items) | 06.04.2023 | Decksterous             |
+| [Invite Friend (Use-Case)](https://github.com/i3ene/decksterous/wiki/UC:-Invite-Friend) | 06.04.2023 | Decksterous             |
 
 ## 2. Overall Description
 
