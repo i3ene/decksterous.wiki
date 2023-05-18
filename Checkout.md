@@ -12,7 +12,17 @@
     },
     "auth": {
         "secret": "example_secret"
+    },
+    "mail": {
+      "host": "smpt.example.host",
+      "port": {
+        "send": "587",
+        "receive": "993"
+      },
+      "address": "mail@example.host",
+      "password": "example_password"
     }
+  }
 }
 ```
 
