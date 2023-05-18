@@ -16,8 +16,8 @@
     "mail": {
         "host": "smpt.example.host",
         "port": {
-            "send": "587",
-            "receive": "993"
+            "send": "123",
+            "receive": "123"
         },
         "address": "mail@example.host",
         "password": "example_password"
