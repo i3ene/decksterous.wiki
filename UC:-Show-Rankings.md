@@ -24,7 +24,7 @@ Every user has the option to look at the rankings and leaderboard.
 
 ### 2.1.3 Narrative
 ```gherkin
-Feature: trade items
+Feature: show rankings
 
   As a signed-in user
   I want to see the leaderboard and rankings
