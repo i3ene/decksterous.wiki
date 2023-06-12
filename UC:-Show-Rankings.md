@@ -1,5 +1,4 @@
-# 1 Trade items
-Trading operation
+# 1 Show Rankings
 
 ## 1.1 Brief Description
 Every user has the option to look at the rankings and leaderboard.
