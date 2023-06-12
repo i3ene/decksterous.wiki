@@ -17,11 +17,11 @@ Every user has the option to buy items from the shop.
 
 ### 2.1.1 Activity Diagram
 
-
+![Diagram](https://i3ene.github.io/decksterous/diagrams/activity_buy_item.drawio.svg)
 
 ### 2.1.2 Mock-up
 
-
+![Mockup](https://i3ene.github.io/decksterous/diagrams/mockup_marketplace.png)
 
 ### 2.1.3 Narrative
 ```gherkin
