@@ -16,11 +16,11 @@ Every user has the option to look at the rankings and leaderboard.
 
 ### 2.1.1 Activity Diagram
 
-
+![Diagram](https://i3ene.github.io/decksterous/diagrams/activity_show_rankings.drawio.svg)
 
 ### 2.1.2 Mock-up
 
-
+![Mockup](https://i3ene.github.io/decksterous/diagrams/mockup_rankings.png)
 
 ### 2.1.3 Narrative
 ```gherkin
