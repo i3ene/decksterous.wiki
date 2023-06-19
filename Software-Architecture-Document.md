@@ -79,6 +79,8 @@ This document describes the technical architecture of the `Decksterous` project,
 | UC Create new Decks           | [Create new Decks](https://github.com/i3ene/decksterous/wiki/UC:-Create-new-Decks) |
 | UC Trade Items		| [Trade Items](https://github.com/i3ene/decksterous/wiki/UC:-Trade-Items) |
 | UC Invite Friend              | [Invite Friend](https://github.com/i3ene/decksterous/wiki/UC:-Invite-Friend) |
+| UC Show Rankings              | [Show Rankings](https://github.com/i3ene/decksterous/wiki/UC:-Show-Rankings) | 
+| UC Buy Shop Items             | [Buy Shop Items](https://github.com/i3ene/decksterous/wiki/UC:-Buy-Shop-Items) |
 
 
 
