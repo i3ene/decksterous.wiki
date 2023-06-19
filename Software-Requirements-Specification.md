@@ -58,6 +58,8 @@ All information about a user itself is displayed here. This contains level, rank
 | [Create new Decks (Use-Case)](https://github.com/i3ene/decksterous/wiki/UC:-Create-new-Decks) | 06.04.2023 | Decksterous             |
 | [Trade Items (Use-Case)](https://github.com/i3ene/decksterous/wiki/UC:-Trade-Items) | 06.04.2023 | Decksterous             |
 | [Invite Friend (Use-Case)](https://github.com/i3ene/decksterous/wiki/UC:-Invite-Friend) | 06.04.2023 | Decksterous             |
+| [Show Rankings (Use-Case)](https://github.com/i3ene/decksterous/wiki/UC:-Show-Rankings) | 10.06.2023 | Decksterous             |
+| [Buy Shop Items (Use-Case)](https://github.com/i3ene/decksterous/wiki/UC:-Buy-Shop-Items) | 10.06.2023 | Decksterous             |
 
 ## 2. Overall Description
 
